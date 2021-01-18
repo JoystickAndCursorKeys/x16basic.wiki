@@ -1,4 +1,4 @@
-Welcome to the x16basic wiki!
+Welcome to the joystickandcursorkeys/x16basic wiki!
 
 
 This is a small repository where I will add some basic tutorials for coding on the X16 in BASIC
